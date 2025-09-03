@@ -1,0 +1,105 @@
+Timestamp,name,state,city,website,type,public
+8/21/2025 22:26:28,Alabama A&M University,AL,Normal,http://www.aamu.edu/,4 Year,N
+8/21/2025 22:26:52,Alabama State University,AL,Montgomery,http://www.alasu.edu/,4 Year,Y
+8/21/2025 22:27:14,Bishop State Community College,AL,Mobile,http://www.bishop.edu/,2 Year,Y
+8/21/2025 22:28:14,Gadsden State Community College,AL,Gadsden,http://www.gadsdenstate.edu/,2 Year,Y
+8/21/2025 22:29:11,Lawson State Community College,AL,Birmingham,http://www.lawsonstate.edu/,2 Year,Y
+8/21/2025 22:29:56,Miles College,AL,Fairfield,http://www.miles.edu/,4 Year,N
+8/21/2025 22:30:21,Oakwood University,AL,Hunstville,http://www.oakwood.edu/,4 Year,N
+8/21/2025 22:31:19,Selma University,AL,Selma,https://www.selmau.edu/,4 Year,N
+8/21/2025 22:31:43,Shelton State Community College,AL,Tuscaloosa,http://sheltonstate.edu/,2 Year,Y
+8/21/2025 22:32:05,Stillman College,AL,Tuscaloosa,http://www.stillman.edu/,4 Year,N
+8/21/2025 22:32:26,Talladega College,AL,Talladega,http://www.talladega.edu/,4 Year,N
+8/21/2025 22:33:36,Tuskegee University,AL,Tuskegee,http://www.tuskegee.edu/,4 Year,N
+8/21/2025 22:34:03,J.F. Drake State Community and Technical College,AL,Hunstville,http://www.drakestate.edu/,2 Year,Y
+8/22/2025 9:11:59,University of Arkansas at Pine Bluff,AR,Pine Bluff,http://www.uapb.edu/,4 Year,Y
+8/22/2025 9:12:32,Arkansas Baptist College,AR,Little Rock,http://www.arkansasbaptist.edu/,4 Year,N
+8/22/2025 9:13:02,Philander Smith College,AR,Little Rock,http://www.philander.edu/,4 Year,N
+8/22/2025 9:13:22,Shorter College,AR,Little Rock,http://www.shortercollege.edu/,2 Year,N
+8/22/2025 9:16:06,Charles R. Drew University of Medicine and Science,CA,Los Angeles,https://www.cdrewu.edu/,4 Year,N
+8/22/2025 9:17:57,Delaware State University,DE,Dover,http://www.desu.edu/,4 Year,Y
+8/22/2025 9:18:26,Howard University,D.C.,Washington,http://www2.howard.edu/,4 Year,N
+8/22/2025 9:19:34,University of the District of Columbia,D.C.,Washington,http://www.udc.edu/,4 Year,Y
+8/22/2025 9:35:00,Bethune Cookman University,FL,Daytona Beach,http://www.cookman.edu/,4 Year,N
+8/22/2025 9:35:22,Edward Waters College,FL,Jacksonville,http://www.ewc.edu/,4 Year,N
+8/22/2025 9:35:51,Florida A&M University,FL,Tallahassee,http://www.famu.edu/,4 Year,Y
+8/22/2025 9:36:18,Florida Memorial University,FL,Miami Gardens,http://www.fmuniv.edu/,4 Year,N
+8/22/2025 9:37:17,Albany State University,GA,Albany,http://www.asurams.edu/,4 Year,Y
+8/22/2025 9:37:43,Fort Valley State University,GA,Fort Valley,http://www.fvsu.edu/,4 Year,Y
+8/22/2025 9:38:07,Savannah State University,GA,Savannah,http://www.savannahstate.edu/,4 Year,Y
+8/22/2025 9:38:54,Clark Atlanta University,GA,Atlanta,www.cau.edu,4 Year,N
+8/22/2025 9:39:21,Interdenominational Theological Center,GA,Atlanta,http://www.itc.edu/,4 Year,N
+8/22/2025 9:39:38,Morehouse College,GA,Atlanta,http://www.morehouse.edu/,4 Year,N
+8/22/2025 9:39:57,Morehouse School of Medicine,GA,Atlanta,http://www.msm.edu/,4 Year,N
+8/22/2025 9:40:18,Morris Brown College,GA,Atlanta,http://morrisbrown.edu/,4 Year,N
+8/22/2025 9:40:40,Paine College,GA,Augusta,http://www.paine.edu/,4 Year,N
+8/22/2025 9:40:55,Spelman College,GA,Atlanta,http://www.spelman.edu/,4 Year,N
+8/22/2025 9:42:39,Kentucky State University,KY,Frankfort,http://kysu.edu/,4 Year,Y
+8/22/2025 9:42:58,Simmons College,KY,Louisville,http://www.simmonscollegeky.edu/,4 Year,N
+8/22/2025 9:43:25,Grambling State Univeristy,LA,Grambling,http://www.gram.edu/,4 Year,Y
+8/22/2025 9:44:23,Southern University and A&M College,LA,Baton Rouge,http://www.subr.edu/,4 Year,Y
+8/22/2025 9:45:22,Dillard University,LA,New Orleans,http://www.dillard.edu/,4 Year,N
+8/22/2025 9:45:43,Xavier Univeristy of Louisiana,LA,New Orleans,http://www.xula.edu/,4 Year,N
+8/22/2025 10:09:38,Bowie State University,MD,Bowie,http://www.bowiestate.edu/,4 Year,Y
+8/22/2025 10:09:59,Coppin State University,MD,Baltimore,http://www.coppin.edu/,4 Year,Y
+8/22/2025 10:10:19,Morgan State University,MD,Baltimore,http://morgan.edu/,4 Year,Y
+8/22/2025 10:10:49,University of Maryland Eastern Shore,MD,Princess Anne,http://www.umes.edu/,4 Year,Y
+8/22/2025 10:11:37,Alcorn State University,MS,Lorman,http://www.alcorn.edu/,4 Year,Y
+8/22/2025 10:11:56,Jackson State University,MS,Jackson,http://www.jsums.edu/,4 Year,Y
+8/22/2025 10:12:21,Mississippi Valley State University,MS,Itta Bena,http://www.mvsu.edu/,4 Year,Y
+8/22/2025 10:13:02,Coahoma Community College,MS,Clarksdale,http://www.coahomacc.edu/,2 Year,Y
+8/22/2025 10:13:29,Hinds Community College-Utica,MS,Utica,http://www.hindscc.edu/,2 Year,Y
+8/22/2025 10:13:51,Rust College,MS,Holly Springs,http://www.rustcollege.edu/,4 Year,N
+8/22/2025 10:14:16,Tougaloo College,MS,Tougaloo,http://www.tougaloo.edu/,4 Year,N
+8/22/2025 10:14:43,Harris-Stowe State Univeristy,MO,St. Louis,http://www.hssu.edu/,4 Year,Y
+8/22/2025 10:15:22,Lincoln University of Missouri,MO,Jefferson City,https://www.lincolnu.edu/,4 Year,Y
+8/22/2025 10:17:15,Elizabeth City State University,NC,Elizabeth City,http://www.ecsu.edu/,4 Year,Y
+8/22/2025 10:17:45,Fayetteville State University,NC,Fayetteville,http://www.uncfsu.edu/,4 Year,Y
+8/22/2025 10:18:22,North Carolina A&T State University,NC,Greensboro,http://www.ncat.edu/,4 Year,Y
+8/22/2025 10:18:53,North Carolina Central University,NC,Durham,http://www.nccu.edu/,4 Year,Y
+8/22/2025 10:20:15,Winston-Salem State University,NC,Winston-Salem,http://www.wssu.edu/,4 Year,Y
+8/22/2025 10:22:45,Barber-Scotia College,NC,Concord,http://www.b-sc.edu/,4 Year,N
+8/22/2025 10:23:08,Bennett College,NC,Greensboro,http://www.bennett.edu/,4 Year,N
+8/22/2025 10:23:35,Johnson C. Smith University,NC,Charlotte,http://www.jcsu.edu/,4 Year,N
+8/22/2025 10:24:01,Livingstone College,NC,Salisbury,http://www.livingstone.edu/,4 Year,N
+8/22/2025 10:24:26,St. Augustine's College,NC,Raleigh,http://www.st-aug.edu/,4 Year,N
+8/22/2025 10:24:47,Shaw University,NC,Raleigh,http://www.shawu.edu/,4 Year,N
+8/22/2025 10:25:11,Central State University,OH,Wilberforce,http://www.centralstate.edu/,4 Year,Y
+8/22/2025 10:25:37,Payne Theological Seminary,OH,Wilberforce,http://payne.edu/,4 Year,N
+8/22/2025 10:26:30,Wilberforce University,OH,Wilberforce,http://www.wilberforce.edu/,4 Year,N
+8/22/2025 10:26:55,Langston University,OK,Langston,http://www.langston.edu/,4 Year,Y
+8/22/2025 10:27:27,Cheyney University of Pennsylvania,PA,Cheyney,http://www.cheyney.edu/,4 Year,Y
+8/22/2025 10:27:56,Lincoln University,PA,Lincoln University,https://www.lincoln.edu/,4 Year,Y
+8/22/2025 10:29:40,South Carolina State University,SC,Orangeburg,http://www.scsu.edu/,4 Year,Y
+8/22/2025 10:30:01,Denmark Technical College,SC,Denmark,http://www.denmarktech.edu/,2 Year,Y
+8/22/2025 10:30:20,Allen University,SC,Columbia,http://www.allenuniversity.edu/,4 Year,N
+8/22/2025 10:30:54,Benedict College,SC,Columbia,http://www.benedict.edu/,4 Year,N
+8/22/2025 10:31:17,Claflin University,SC,Orangeburg,http://www.claflin.edu/,4 Year,N
+8/22/2025 10:31:36,Morris College,SC,Sumter,http://morris.edu/,4 Year,N
+8/22/2025 10:32:00,Voorhees College,SC,Denmark,http://www.voorhees.edu/,4 Year,N
+8/22/2025 10:32:22,Clinton Junior College,SC,Rock Hill,http://clintoncollege.edu/,2 Year,N
+8/22/2025 10:33:45,Tennessee State Univeristy,TN,Nashville,http://www.tnstate.edu/,4 Year,Y
+8/22/2025 10:34:06,American Baptist College,TN,Nashville,http://www.abcnash.edu/,4 Year,N
+8/22/2025 10:34:23,Fisk University,TN,Nashville,http://www.fisk.edu/,4 Year,N
+8/22/2025 10:34:53,Knoxville College,TN,Knoxville,http://www.knoxvillecollege.edu/,4 Year,N
+8/22/2025 10:35:12,Lane College,TN,Jackson,http://www.lanecollege.edu/,4 Year,N
+8/22/2025 10:38:27,LeMoyne-Owen College,TN,Memphis,http://www.loc.edu/,4 Year,N
+8/22/2025 10:38:46,Meharry Medical College,TN,Nashville,http://www.mmc.edu/,4 Year,N
+8/22/2025 10:39:18,Prairie View A&M Univeristy,TX,Prairie View,http://www.pvamu.edu/,4 Year,Y
+8/22/2025 10:39:48,Texas Southern University,TX,Houston,http://www.tsu.edu/,4 Year,Y
+8/22/2025 10:40:13,St. Philip's College,TX,San Antonio,http://www.alamo.edu/,2 Year,Y
+8/22/2025 10:40:49,Huston-Tillotson University,TX,Austin,http://htu.edu/,4 Year,N
+8/22/2025 10:41:14,Jarvis Christian College,TX,Hawkins,http://www.jarvis.edu/,4 Year,N
+8/22/2025 10:41:33,Paul Quinn College,TX,Dallas,http://www.pqc.edu/,4 Year,N
+8/22/2025 10:41:58,Southwestern Christian College,TX,Terrell,http://www.swcc.edu/,4 Year,N
+8/22/2025 10:42:22,Texas College,TX,Tyler,http://www.texascollege.edu/,4 Year,N
+8/22/2025 10:42:38,Wiley College,TX,Marshall,http://www.wileyc.edu/,4 Year,N
+8/22/2025 10:43:24,Norfolk State Univeristy,VA,Norfolk,http://www.nsu.edu/,4 Year,Y
+8/22/2025 10:43:43,Virginia State University,VA,Petersburg,http://www.vsu.edu/,4 Year,Y
+8/22/2025 10:44:28,Hampton University,VA,Hampton,http://www.hamptonu.edu/,4 Year,N
+8/22/2025 10:44:48,Virginia Union Univeristy,VA,Richmond,http://www.vuu.edu/,4 Year,N
+8/22/2025 10:45:10,Virginia University of Lynchburg,VA,Lynchburg,http://www.vul.edu/,4 Year,N
+8/22/2025 11:24:52,Bluefield State College,WV,Bluefield,http://bluefieldstate.edu/,4 Year,Y
+8/22/2025 11:25:15,West Virginia State University,WV,Institute,http://www.wvstateu.edu/,4 Year,Y
+8/22/2025 11:26:03,University of the Virgin Islands - St. Thomas,V.I.,St. Thomas,http://www.uvi.edu/,4 Year,Y
+8/22/2025 11:26:26,University of the Virgin Islands - Albert A Sheen,V.I.,Kingshill,http://www.uvi.edu/,4 Year,Y
